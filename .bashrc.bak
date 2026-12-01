@@ -1,0 +1,2 @@
+runpush() { python "$1" && git add "$1" && git commit -m "${2:-Update $1}" && git push -u origin main; }
+export TERM=xterm-256color

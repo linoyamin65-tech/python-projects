@@ -1,0 +1,8 @@
+print ("---Bill Splitter---"))
+# ask for the bill details
+total_bill =  float(input("How many people are splitting it?"))
+# calculat£ each persons shares
+each_person = total_bill/people
+#show the result rounded to two decimal placers
+print ("Each person should pay/:", round(each_person, 2))
+
