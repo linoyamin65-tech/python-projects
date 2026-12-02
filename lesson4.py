@@ -1,3 +1,6 @@
+
+
+
 marks = int(input("Enter your BIT 111 marks (0-100):"))
 if marks >= 70:
     print("Grade A : Excellent work!")
