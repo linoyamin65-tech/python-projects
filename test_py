@@ -1,0 +1,2 @@
+favorite_subject = input( "What is your favorite subject: ")
+print (f"Your favorite subject is {favorite_subject}")
